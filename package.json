@@ -7,7 +7,8 @@
     "all-transfers": "ts-node src/all-transfers/index.ts",
     "all-erc20-transfers-and-approvals": "ts-node src/all-erc20-transfers-and-approvals/index.ts",
     "nft-holders": "ts-node src/nft-holders/index.ts",
-    "smart-contracts-deployed": "ts-node src/smart-contracts-deployed/index.ts"
+    "smart-contracts-deployed": "ts-node src/smart-contracts-deployed/index.ts",
+    "contract-interactions": "ts-node src/contract-interactions/index.ts"
   },
   "keywords": [],
   "author": "",
